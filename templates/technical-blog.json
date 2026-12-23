@@ -1,0 +1,28 @@
+{
+  "templateId": "technical-blog",
+  "name": "Technical Architecture & Deep-Dive Blog",
+  "intent": "In-depth engineering analysis, systems architecture, security deep dives, or benchmark/tradeoff articles.",
+  "targetWordCount": { "min": 1400, "ideal": 2200, "max": 3500 },
+  "tone": "authoritative, concrete, practitioner-focused, evidence-backed",
+  "seoTargets": {
+    "titleChars": [45, 70],
+    "metaTitleChars": [50, 62],
+    "metaDescriptionChars": [135, 160],
+    "internalLinks": [2, 4],
+    "faqCount": [3, 5]
+  },
+  "visualPlanDefaults": [
+    { "role": "hero", "placement": "mainImage", "aspectRatio": "16:9", "strategy": "generate" },
+    { "role": "architecture-diagram", "placement": "afterSection:2", "aspectRatio": "16:9", "strategy": "diagram" },
+    { "role": "comparison-visual", "placement": "afterSection:4", "aspectRatio": "4:3", "strategy": "generate" }
+  ],
+  "sectionBlueprint": [
+    { "headingLevel": "intro", "purpose": "Hook, concrete problem statement, and thesis", "elements": ["rich-paragraphs", "callout:tldr"] },
+    { "headingLevel": "h2", "purpose": "Core context / architectural forces & constraints", "elements": ["paragraphs", "bullet-list"] },
+    { "headingLevel": "h2", "purpose": "System design & implementation details", "elements": ["h3-subsections", "code-block", "architecture-diagram"] },
+    { "headingLevel": "h2", "purpose": "Failure modes, security, and operational tradeoffs", "elements": ["comparison-list", "callout:warning", "blockquote"] },
+    { "headingLevel": "h2", "purpose": "Adoption roadmap or production checklist", "elements": ["numbered-list", "code-block"] },
+    { "headingLevel": "h2", "purpose": "Conclusion & actionable next steps", "elements": ["summary-paragraphs"] }
+  ],
+  "requiredTrailingSections": ["faqs", "references"]
+}

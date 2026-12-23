@@ -1,0 +1,35 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.local.json
+*credentials*.json
+*secret*
+
+# Node / JS tooling
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+bun.lockb
+coverage/
+.nyc_output/
+dist/
+
+# Sanity / temporary artifacts
+.sanity/
+tmp/
+.tmp/
+*.tmp
+generated-assets/
+
+# IDE and OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local desktop assistant state
+.freebuff/

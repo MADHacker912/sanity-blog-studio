@@ -1,0 +1,24 @@
+{
+  "templateId": "news-blog",
+  "name": "Product Release & Industry News Brief",
+  "intent": "Timely announcement, changelog analysis, or concise industry update.",
+  "targetWordCount": { "min": 550, "ideal": 900, "max": 1400 },
+  "tone": "crisp, factual, inverted-pyramid, zero hype",
+  "seoTargets": {
+    "titleChars": [40, 68],
+    "metaTitleChars": [48, 62],
+    "metaDescriptionChars": [130, 160],
+    "internalLinks": [1, 3],
+    "faqCount": [2, 4]
+  },
+  "visualPlanDefaults": [
+    { "role": "hero", "placement": "mainImage", "aspectRatio": "16:9", "strategy": "generate" }
+  ],
+  "sectionBlueprint": [
+    { "headingLevel": "intro", "purpose": "Lead summary answering who, what, when, and why it matters", "elements": ["rich-paragraphs", "callout:highlights"] },
+    { "headingLevel": "h2", "purpose": "What changed (key details & specs)", "elements": ["bullet-list"] },
+    { "headingLevel": "h2", "purpose": "Who is affected and migration/action steps", "elements": ["numbered-list", "blockquote"] },
+    { "headingLevel": "h2", "purpose": "Availability & next milestones", "elements": ["summary-paragraphs"] }
+  ],
+  "requiredTrailingSections": ["faqs", "references"]
+}

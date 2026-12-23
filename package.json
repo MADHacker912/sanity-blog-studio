@@ -1,0 +1,27 @@
+{
+  "name": "sanity-blog-studio",
+  "version": "1.0.0",
+  "description": "An autonomous AI Agent Skill for creating, managing, optimizing, and publishing rich blog content directly to Sanity CMS.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/configuration-tests.test.mjs tests/content-validation-tests.test.mjs tests/portable-text-tests.test.mjs tests/schema-and-workflow-tests.test.mjs",
+    "test:integration": "node --test tests/integration-tests.test.mjs",
+    "test:all": "node --test tests/*.test.mjs",
+    "lint": "node scripts/validate-skill.mjs --strict",
+    "validate": "node scripts/validate-config.mjs",
+    "check": "npm run lint && npm test"
+  },
+  "keywords": [
+    "sanity",
+    "cms",
+    "agent-skill",
+    "portable-text",
+    "blog",
+    "seo",
+    "groq"
+  ]
+}

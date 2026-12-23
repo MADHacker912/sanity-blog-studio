@@ -1,0 +1,27 @@
+{
+  "templateId": "editorial-blog",
+  "name": "Editorial Thought-Leadership & Industry Analysis",
+  "intent": "Strategic commentary, trend synthesis, market/policy shifts, or executive perspective.",
+  "targetWordCount": { "min": 1100, "ideal": 1600, "max": 2600 },
+  "tone": "insightful, balanced, authoritative, journalistic",
+  "seoTargets": {
+    "titleChars": [45, 70],
+    "metaTitleChars": [50, 62],
+    "metaDescriptionChars": [135, 160],
+    "internalLinks": [2, 4],
+    "faqCount": [3, 4]
+  },
+  "visualPlanDefaults": [
+    { "role": "hero", "placement": "mainImage", "aspectRatio": "16:9", "strategy": "generate" },
+    { "role": "editorial-illustration-1", "placement": "afterSection:2", "aspectRatio": "3:2", "strategy": "generate" },
+    { "role": "editorial-illustration-2", "placement": "afterSection:4", "aspectRatio": "3:2", "strategy": "generate" }
+  ],
+  "sectionBlueprint": [
+    { "headingLevel": "intro", "purpose": "Opening framing, real-world stakes, and central thesis", "elements": ["rich-paragraphs"] },
+    { "headingLevel": "h2", "purpose": "Key drivers transforming the landscape", "elements": ["h3-subsections", "editorial-illustration-1"] },
+    { "headingLevel": "h2", "purpose": "Strategic implications and counterarguments", "elements": ["blockquote", "callout:insight"] },
+    { "headingLevel": "h2", "purpose": "What organizations should prioritize next", "elements": ["numbered-list", "editorial-illustration-2"] },
+    { "headingLevel": "h2", "purpose": "Closing outlook", "elements": ["summary-paragraphs"] }
+  ],
+  "requiredTrailingSections": ["faqs", "references"]
+}

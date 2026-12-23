@@ -1,0 +1,28 @@
+{
+  "templateId": "tutorial-blog",
+  "name": "Hands-On Step-by-Step Tutorial",
+  "intent": "Practical implementation guide teaching readers to build, configure, or deploy a real project end-to-end.",
+  "targetWordCount": { "min": 1200, "ideal": 1800, "max": 3000 },
+  "tone": "clear, instructional, reproducible, beginner-safe yet production-aware",
+  "seoTargets": {
+    "titleChars": [45, 70],
+    "metaTitleChars": [50, 62],
+    "metaDescriptionChars": [135, 160],
+    "internalLinks": [2, 3],
+    "faqCount": [3, 5]
+  },
+  "visualPlanDefaults": [
+    { "role": "hero", "placement": "mainImage", "aspectRatio": "16:9", "strategy": "generate" },
+    { "role": "setup-diagram", "placement": "afterSection:2", "aspectRatio": "16:9", "strategy": "diagram" },
+    { "role": "step-gallery", "placement": "afterSection:4", "aspectRatio": "4:3", "strategy": "generate" }
+  ],
+  "sectionBlueprint": [
+    { "headingLevel": "intro", "purpose": "What the reader will build and why it matters", "elements": ["rich-paragraphs", "callout:outcome"] },
+    { "headingLevel": "h2", "purpose": "Prerequisites & hardware/software requirements", "elements": ["bullet-list", "callout:tip"] },
+    { "headingLevel": "h2", "purpose": "Architecture / project setup", "elements": ["setup-diagram", "code-block"] },
+    { "headingLevel": "h2", "purpose": "Step-by-step build instructions", "elements": ["h3-steps", "code-block", "numbered-list"] },
+    { "headingLevel": "h2", "purpose": "Verification, testing & troubleshooting", "elements": ["code-block", "callout:warning", "bullet-list"] },
+    { "headingLevel": "h2", "purpose": "Next enhancements & wrap-up", "elements": ["summary-paragraphs"] }
+  ],
+  "requiredTrailingSections": ["faqs", "references"]
+}
